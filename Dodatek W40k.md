@@ -1,5 +1,6 @@
-# Tvorba postavy
-## Dovednosti a talenty postavy dle zázemí
+# Tvorba postavy a vylepšování postavy
+## Dovednosti a Talenty podle zázemí
+
 ### Asuryani
 - Bojové Dovednosti 15
 - Praktické Dovednosti 30
@@ -21,6 +22,15 @@
 - Odborné Dovednosti 15
 - Talent Duše místa
 - Talent Divoký Hon
+
+## Dovednosti a Talenty podle Profese
+Viz 3.1.2
+## Volné Dovednosti a Talenty
+- 25 bodů do Uhýbání
+- 25 bodů do Postřehu
+- 25 bodů do Atletiky
+- 50 bodů do libovolných Dovedností
+- 3 libovolné Talenty
 # Talenty
 ## Síla z bolesti
 **Požadavek**: Zázemí Drukhari
@@ -57,147 +67,155 @@ Celkem lze tedy pomocí tohoto talentu obnovit až 6 Odhodlání, nebo 3 Únavy,
 **Požadavek**: Zázemí Exodité
 **Efekt**: Třikrát za sezení, pokud tvoje postava uspěje v hodu proti oponentovi proti kterému házela jiná spřátelená postava, ať už úspěšně nebo neúspěšně, získá tvoje postava zpět 1 Odhodlání.
 Tento talent lze použít v Boji, v sociální konfliktu, nebo kdekoli jinde kde by jeho spuštění reprezentovalo použití skupinové taktiky a smečkové mentality.
-### Vaulova výheň
-**Požadavek**: Boj z dálky 50
-**Efekt**: Tvoje Tavozbraně snižují zbroj cíle o hodnotu Způsobeného zranění
-### Khainova krev
-**Požadavek**: Boj z dálky 50
-**Efekt**: Tvoje Flambozbraně způsobují Zapálení s intenzitou 15
-### Bouře mečů
-**Požadavek**: Boj z dálky 50
-**Efekt**: Tvoje Šuriken zbraně způsobují o 1 Poškození navíc
-### Polibek Lamean
-**Požadavek**: Boj z dálky 50
-**Efekt**: Tvůj Talent Síla z Bolesti se spouští pokud Postava ve Střední vzdálenosti selže v hodu na vyhnutí se efektům Jedu
 ### Čepele světla
 **Požadavek**: Boj zblízka 50
 **Efekt:** Proti Útoku z dálky se lze krýt s použitím Energo- nebo Silo- zbraně. Pokud je takový hod Kritický úspěch, střela je odražena zpět na útočníka, s DoS rovnému tvému hodu na Kryt.
 Nelze použít proti granátům.
 # Výbava
-## Nové zbraně pro boj zblízka
-| Jméno           | Poškození | Vyber lokaci | Odzbrojení | Povalení | Délka | Váha | Cena | Vlastnosti  |
-| --------------- | --------- | ------------ | ---------- | -------- | ----: | ---: | ---: | ----------- |
-| Mučící rukavice | 0 + DoS   | 1            | -          | 5        |     0 |    0 |    - | Brutální    |
-| Agonizér        | 1 + DoS   | 4            | 4          | 3        |     3 |    1 |    - | Brutální    |
-| Energopěst      | 6 + DoS   | 5            | 5          | 5        |     0 |    3 |    - | Penetrace 4 |
-### Varianty zbraní pro boj zblízka
-#### Roto- zbraň
-**Požadavek**: Nůž, meč nebo sekera
-**Efekt**: Zbraň získá Brutální
-**Příklad**: Rotomeč, Obouruční rotomeč, rotosekera
-#### Mono- zbraň
-**Požadavek**: Nůž, meč nebo sekera
-**Efekt**: Zbraň získá +2 Penetrace
-**Příklad**: Mononůž, monomeč
-#### Energo- zbraň
-**Požadavek**: Meč, palcát, kopí, sekera nebo palice
-**Efekt**: Zbraň získá +3 Penetrace, anebo +4 penetrace pokud je její základní poškození 6 a více
-**Příklad**: Energomeč, energosekera, energokladivo
-#### Silo- zbraň
-**Požadavek**: Meč, kopí, hůl
-**Efekt**: Zbraň získá +X poškození, kde X je polovina aktuálního Magického náboje uživatele
-**Příklad**: Silomeč, silohůl
-## Nové zbraně pro boj z dálky
-| Jméno               | Poškození   | Vyber lokaci | Odzbrojení | Povalení |  Dostřel | Váha | Cena | Vlastnosti                                                       |
-| ------------------- | ----------- | ------------ | ---------- | -------- | -------: | ---: | ---: | ---------------------------------------------------------------- |
-| Malorážní pistole   | 3 + DoS     | 6            | 5          | 5        |   Krátký |    1 |    - | Nabíjení 1, Zásobník 8                                           |
-| Pistole             | 4 + DoS     | 6            | 5          | 5        |   Krátký |    1 |    - | Nabíjení 1, Zásobník 10                                          |
-| Velkorážní pitole   | 5 + DoS     | 6            | 5          | 5        |   Krátký |    1 |    - | Nabíjení 1, Zásobník 6                                           |
-| Karabina            | 4 + DoS     | 6            | 5          | 5        |  Střední |    2 |    - | Nabíjení 1, Dávka 3,  Zásobník 20                                |
-| Útočná puška        | 5+ DoS      | 6            | 5          | 5        |   Dlouhý |    2 |    - | Nabíjení 1, Dávka 3, Penetrace 1 Plnoautomatická 20, Zásobník 20 |
-| Ostřelovací puška   | 6 + DoS     | 6            | 5          | 5        | Extrémní |    2 |    - | Nabíjení 1, Penetrace 2, Zásobník 5                              |
-| Lehký kulomet       | 5 + DoS     | 6            | 5          | 5        |   Dlouhý |    3 |    - | Nabíjení 1, Penetrace 1  Plnoautomatická 20, Zásobník 100        |
-| Střední kulomet     | 6 + DoS     | 6            | 5          | 5        | Extrémní |    4 |    - | Nabíjení 1, Penetrace 2 Plnoautomatická 20, Zásobník 100         |
-| Brokovnice          | 4 + DoS     | 6            | 5          | 5        |   Krátký |    2 |    - | Nabíjení 2, Zásobník 10, Rozptyl                                 |
-| Granátomet          | Jako Granát | 6            | 5          | 5        |  Střední |    2 |    - | Nabíjení 1, Zásobník 1                                           |
-| Raketomet           | Jako Granát | 6            | 5          | 5        | Extrémní |    4 |    - | Nabíjení 1, Zásobník 1                                           |
-| Tříštivý granát     | 8           | -            | -          | -        |  Střední |    1 |    - | Plošný                                                           |
-| Protitankový granát | 8           | -            | -          | -        |  Střední |    1 |    - | Rozptyl, Penetrace 5                                             |
+## Zbraně pro boj zblízka
+| Jméno             | Poškození | Vyber lokaci | Povalení | Délka |         Váha | Cena | Vlastnosti                                                        |
+| ----------------- | --------- | ------------ | -------- | ----: | -----------: | ---: | ----------------------------------------------------------------- |
+| Rotomeč           | 5 + DoS   | 3            | 5        |     1 |            1 |  500 | Brutální 2                                                        |
+| Obouruční rutomeč | 7 + DoS   | 5            | 2        |     2 |            2 |  800 | Brutální 3, Obouruční, Masivní                                    |
+| Silohůl           | 4 + DoS   | 3            | 4        |     2 |            1 |   25 | Psychoaktivní                                                     |
+| Silomeč           | 4 + DoS   | 3            | 5        |     1 |            1 |  150 | Psychoaktivní                                                     |
+| Elektrobič        | 1 + DoS   | 5            | 3        |     3 |              |  500 | Ochromující, nelze použít ke krytí                                |
+| Elektropalcát     | 4 + DoS   | 4            | 5        |     1 |            1 |  250 | Ochromující                                                       |
+| Energopěst        | 9 + DoS   | 5            | 2        |     2 |            2 | 4000 | Masivní, Penetrace 3                                              |
+| Energonůž         | 3 + DoS   | 2            | 6        |     0 | 0 (1 za 2+ ) | 2000 | Penetrace 1, Penetrace 5 proti Ležícímu nebo Chycenému oponentovi |
+| Energopalcát      | 7 + DoS   | 4            | 5        |     1 |            1 | 3000 | Penetrace 1                                                       |
+| Energomeč         | 6 + DoS   | 3            | 5        |     1 |            1 | 3000 | Penetrace 2                                                       |
+| Mononůž           | 1 + DoS   | 2            | 6        |     0 | 0 (1 za 2+ ) | 1000 | Penetrace 1, Penetrace 5 proti Ležícímu nebo Chycenému oponentovi |
+| Monomeč           | 4 + DoS   | 3            | 5        |     1 |            1 | 1500 | Penetrace 1                                                       |
+| Pěsti             | 0 + DoS   | 1            | 4        |     0 |            0 |    0 | Nesmrtící                                                         |
+| Boxer             | 0 + DoS   | 1            | 4        |     0 |            0 |   30 |                                                                   |
+| Nůž               | 1 + DoS   | 2            | 6        |     0 | 0 (1 za 2+ ) |   50 | Penetrace 5 proti Ležícímu nebo Chycenému oponentovi              |
+| Meč               | 4 + DoS   | 3            | 5        |     1 |            1 |  150 |                                                                   |
+| Palcát            | 4 + DoS   | 4            | 5        |     1 |            1 |  100 | Penetrace 1                                                       |
+| Hůl               | 4 + DoS   | 3            | 4        |     2 |            1 |   25 | Nesmrtící                                                         |
+| Bič               | 1 + DoS   | 5            | 3        |     3 |              |   60 | Nesmrtící, nelze použít ke Krytí                                  |
+| Obouruční meč     | 6 + DoS   | 5            | 2        |     2 |            2 |  300 | Obouruční, Masivní                                                |
+| Palice            | 6 + DoS   | 5            | 2        |     2 |            2 |  150 | Obouruční, Masivní, Penetrace 1                                   |
+## Zbraně pro boj z dálky
+| Jméno             | Poškození   | Vyber lokaci | Povalení |      Dostřel | Zásobník | Váha |        Cena | Vlastnosti                                                                                                  |
+| ----------------- | ----------- | ------------ | -------- | -----------: | -------: | ---: | ----------: | ----------------------------------------------------------------------------------------------------------- |
+| Bolt Pistole      | 8 + DoS     | 5            | 5        |      Střední |       10 |    2 |  4000 (400) | Rozptyl, Penetrace 1                                                                                        |
+| Bolter            | 8 + DoS     | 6            | 5        |       Dlouhý |       20 |    3 |  5000 (500) | Rozptyl, Penetrace 1, Dávka 3, Automat 20, Obouruční                                                        |
+| Těžký Bolter      | 8+ DoS      | 6            | 5        |       Dlouhý |      100 |    4 |  9000 (900) | Rozptyl, Penetrace 1, Dávka 3, Automat 20, Nabíjení 2, Obouruční                                            |
+| Flambo Pistole    | 7 + DoS     | -            | 5        |       Krátký |        2 |    2 |    500 (25) | Plamenomet                                                                                                  |
+| Flambák           | 8 + DoS     | -            | 5        |      Střední |        4 |    4 |   1000 (50) | Plamenomet, lze vyprázdnit zásobník jako Akci a způsobit aby Zóna byla Nebezpečná (intenzita 10), Obouruční |
+| Laspistole        | 5 + DoS     | 4            | 5        |      Střední |       10 |    1 |   400 (100) | Dávka 3, Spolehlivá                                                                                         |
+| Laskvér           | 6 + DoS     | 6            | 5        |       Dlouhý |       20 |    2 |   600 (150) | Dávka 3, Automat 20, Spolehlivá, Obouruční                                                                  |
+| Dlouhý laskvér    | 6 + DoS     | 6            | 5        |     Extrémní |       10 |    2 |  1000 (250) | Penetrace 1, Spolehlivá, Obouruční                                                                          |
+| Rotační laskvér   | 10 + DoS    | 6            | 5        | Velmi Dlouhý |      100 |    4 |  3000 (300) | Penetrace 1, Spolehlivá, Automat 20, Obouruční                                                              |
+| Laskanón          | 18 + DoS    | 6            | 5        |     Extrémní |        5 |    5 | 8000 (2000) | Penetrace 6, Obouruční                                                                                      |
+| Granátomet        | Dle granátu | 6            | 5        |       Dlouhý |        6 |    2 |        1000 | Obouruční                                                                                                   |
+| Raketomet         | Dle rakety  | 6            | 5        |     Extrémní |        1 |    3 |        2000 | Obouruční                                                                                                   |
+| Tavo pistole      | 16 + DoS    | 5            | 5        |       Krátký |        3 |    2 |  8000 (400) | Ničí zbroj                                                                                                  |
+| Tavomet           | 16 + DoS    | 6            | 5        |      Střední |        5 |    3 | 9000 (4500) | Obouruční, Ničí zbroj                                                                                       |
+| Plasma pistole    | 10 + DoS    | 6            | 5        |      Střední |        6 |    2 |  7000 (500) | Penetrace 3                                                                                                 |
+| Plasmakvér        | 10 + DoS    | 6            | 5        |       Dlouhý |       12 |    3 |  8000 (550) | Obouruční, Penetrace 3                                                                                      |
+| Autopistole       | 5 + DoS     | 4            | 5        |       Krátký |       20 |    1 |    400 (20) | Dávka 3                                                                                                     |
+| Autokvér          | 6 + DoS     | 6            | 5        |       Dlouhý |       30 |    1 |    600 (30) | Obouruční, Dávka 3, Automat 30                                                                              |
+| Ruční kanón       | 8 + DoS     | 6            | 5        |      Střední |        6 |    1 |    550 (12) | Penetrace 1                                                                                                 |
+| Stub pistole      | 6 + DoS     | 5            | 5        |      Střední |       10 |    1 |    250 (20) | Dávka 3                                                                                                     |
+| Ostřelovačka      | 8 + DoS     | 6            | 5        |     Extrémní |       10 |    2 |   1000 (40) | Obouruční                                                                                                   |
+| Těžký Stubber     | 8 + DoS     | 6            | 5        | Velmi Dlouhý |      100 |    3 |   2000 (60) | Obouruční, Dávka 3, Automat 20                                                                              |
+| Brokovnice        | 6 + DoS     | 6            | 3        |      Střední |        8 |    2 |    400 (10) | Obouruční, Rozptyl                                                                                          |
+| Bojová brokovnice | 6 + DoS     | 6            | 3        |      Střední |       12 |    2 |    600 (15) | Obouruční, Rozptyl                                                                                          |
+| Jehlo pistole     | 1 + DoS     | 4            | 5        |      Střední |        4 |    1 |  1500 (200) | Penetrace 3, Otrávená                                                                                       |
+| Jehlokvér         | 1 + DoS     | 5            | 5        | Velmi Dlouhý |        6 |    2 |  1700 (220) | Obouruční, Penetrace 3, Otrávená                                                                            |
+| Těžký jehlomet    | 3 + DoS     |              |          |              |       20 |    3 |  6000 (600) | Obouruční, Penetrace 5, Otrávená                                                                            |
+| Síťo pistole      | -           | 4            | 2        |        Kráký |        3 |    1 |  1300 (130) | Pokud zasáhne cíl, způsobí Znehybnění. Akce a hod na Hrubou sílu pro přetrhání sítí.                        |
+| Síťomet           | -           | 6            | 2        |      Střední |        6 |    2 |  1300 (150) | Obouruční, Pokud zasáhne cíl, způsobí Znehybnění. Akce a hod na Hrubou sílu pro přetrhání sítí.v            |
+| Šuriken pistol    | 6 + DoS     | 4            | 5        |      Střední |       30 |    1 |  1800 (100) | Penetrace 1, Dávka 6                                                                                        |
+| Šurikenkvér       | 6 + DoS     | 5            | 6        |       Dlouhý |       50 |    2 |  2000 (120) | Obouruční, Penetrace 1, Dávka 6, Automat 30                                                                 |
+| Šurikenkanón      | 10 + DoS    | 5            | 6        | Velmi Dlouhý |      200 |    3 |  7000 (150) | Obouruční, Penetrace 2, Dávka 6, Automat 40                                                                 |
 
-#### Varianty zbraní pro boj z dálky
-#### Las- zbraně
-**Požadavek**: Pistole, Útočná puška, Ostřelovací puška
-**Efekt**: Las- zbraně mají Dostřel o 1 větší, a postihy za střelbu Dávkou a v Plnoautomatickém módu jsou pouze -10 a -20.
-**Příklad**: Laspitol, Laskvér
-#### Šuriken- zbraně
-**Požadavek**: Malorážní pistole, Karabina, Lehký kulomet
-**Efekt**: Šuriken- zbraně mají +1 Penetraci, a jejich X pro Dávku a Plnoautomatický mód jsou dvojnásobné, stejně jako jejich Zásobník.
-**Příklad**: ŠurikenPistol, ŠurikenKatapult, ŠurikenKanón
-#### Střep- zbraně
-**Požadavek**: Velkorážní pistole, Útočná puška, Lehký kulomet
-**Efekt**: Střep- zbraně mohou nést rozličné jedy jako součást střely. Základní jed má charakteristiku: Výdrž nebo -10 Modifikátor na všechny hody po zbytek scény.
-**Příklad**: StřepPistol, StřepKvér, StřepKanón
-#### Bolt- zbraně
-**Požadavek**: Velkorážní pistole, Útočná puška, Ostřelovací puška, Těžký kulomet
-**Efekt**: Bolt- zbraně mají výbušné Projektily, dávající jim Vlastnost Brutální.
-**Příklad**: BoltPistol, Bolter, Těžký Bolter
-#### Flambo- zbraně
-**Požadavek**: Pistole, Karabina
-**Efekt**: Flambo- zbraně nezpůsobují poškození přímo: namísto toho způsobí cíli Zapálení s intenzitou 10 na zasažené lokaci (cíl utrpí 10 Poškození na konci každého svého kola). Dávka Flambo- zbraní zasáhne všechny Postavy na dotek od primárního cíle, za plný efekt.
-Plameno- zbraní lze za 2 Akce zapálit celou Zónu: toto vypotřebuje 10 Munice, a zóna se stane Nebezpečnou s intenzitou plamene 10 do konce scény. Pokud je v Zóně dostatek paliva a kyslíku, oheň může přetrvat, ba se dokonce rozšířit a nabrat na intenzitě.
-**Příklad**: FlamboPistol, Flambák
-#### Tavo- zbraně
-**Požadavek**: Pistole, Karabina
-**Efekt**: Tavo- zbraně mají +5 Penetrace, a pokud způsobí Zranění, trvale sníží Ochranu Zbroje na zasažené lokaci o polovinu Způsobeného zranění.
-**Příklad**: Tavomet, Tavopistole
-#### Plasma- zbraně
-**Požadavek**: Velkorážní pistole, Útočná puška, Střední kulomet
-**Efekt**: Plasma Zbraně mají +2 Poškození a +3 penetrace. Kritický neúspěch při střelbě způsobí násilnou ventilaci plasmy: operátor je zasažen vlastní zbraní do náhodné lokace s 3 DoS. Pokud střílel Dávkou. získá tento zásah +3 DoS. Pokud střílel v plnoautomatickém režimu, získá tento zásah +3 DoS a Rozptyl.
-**Příklad**: Plasmapistol, Plasmakvér
-#### Monofilament- zbraně
-**Požadavek**: Velkorážní pistole, Útočná puška, Těžký kulomet, Tříštivý granát
-**Efekt**: Monofilament zbraně +1 Penetrace, a zasažený cíl získá stav Znehybnění
-**Příklad**: Smrtipletač, Pletopuška
-### Nové Vlastnosti zbraní
-#### Brutální
-Pokud tato zbraň způsobí Zranění, způsobí navíc 2 další Zranění, anebo 3 další zranění pokud je její základní poškození 6 a více
+## Granáty
+
+| Jméno               | Poškození | Váha | Cena | Vlastnosti                                                                                   |
+| ------------------- | --------- | ---- | ---- | -------------------------------------------------------------------------------------------- |
+| Oslepující granát   | -         | 0    | 200  | Plošná, Hod na Postřeh nebo -30 Modifikátor do konce příštího tahu                           |
+| Jedový granát       | -         | 0    | 40   | 5 Interního Zranění - SL z hodu na Výdrž                                                     |
+| Kouřový granát      | -         | 0    | 30   | Způsobí že Zóna je Zakrytá                                                                   |
+| Střepinový granát   | 6         | 0    | 50   | Plošná                                                                                       |
+| Střepinová raketa   | 8         | 1    | 200  | Plošná                                                                                       |
+| Protitankový granát | 12        | 0    | 60   | Rozptyl, Penetrace 6                                                                         |
+| Protitanková raketa | 16        | 1    | 400  | Rozptyl, Penetrace 6                                                                         |
+| Tavobomba           | 16        | 0    | 1000 | Rozptyl, Ničící zbroj                                                                        |
+| Síťový granát       | -         | 0    | 150  | Plošná, Pokud zasáhne cíl, způsobí Znehybnění. Akce a hod na Hrubou sílu pro přetrhání sítí. |
+## Silová pole
+
+| Jméno               | Ochrana | Přetížení | Váha | Cena | Vlastnosti |
+| ------------------- | ------- | --------- | ---- | ---- | ---------- |
+| Lehké silové pole   | d5      | 5         | 0    | 1000 |            |
+| Střední silové pole | d10     | 10        | 0    | 1500 |            |
+
+## Štíty
+| Jméno              | Poškození | Uder štítem | Váha | Cena | Vlastnosti               |
+| ------------------ | --------- | ----------- | ---- | ---- | ------------------------ |
+| Malý energoštít    | DoS       | 7           | 1    | 1500 | +10 Modifikátor ke Krytí |
+| Střední energoštít | 1 + DoS   | 6           | 1    | 2000 | +15 Modifikátor ke Krytí |
+| Velký energoštít   | 2 + DoS   | 5           | 2    | 3000 | +20 Modifikátor ke Krytí |
+## Zbroje
+| Typ                   | Ochrana | Váha za díl           | Cena za díl | Modifikátory k dovednostem                                                                                      |
+| --------------------- | ------- | --------------------- | ----------- | --------------------------------------------------------------------------------------------------------------- |
+| Lehká kožená          | 1       | 1                     | 2           | -                                                                                                               |
+| Těžká kožená          | 2       | 1                     | 12          | -                                                                                                               |
+| Bojový overal         | 2       | 0                     | 250         |                                                                                                                 |
+| Lehká protistřepinová | 3       | 1                     | 150         | -                                                                                                               |
+| Těžká protistřepinová | 4       | 2                     | 250         | **Tělo**: Plížení, Uhýbaní -10<br>**Ruka**: Boj zblízka a z dálky -5<br>**Noha**: Atletika -5                   |
+| Lehká mřížková        | 4       | 2                     | 600         | -                                                                                                               |
+| Těžká mřížková        | 5       | 3                     | 1000        | **Tělo**: Plížení, Uhýbaní -10<br>**Ruka**: Boj zblízka a z dálky -5<br>**Noha**: Atletika -5                   |
+| Lehká krunýřová       | 5       | 2                     | 1500        | **Tělo**: Plížení, Uhýbaní -10<br>**Ruka**: Boj zblízka a z dálky -5<br>**Noha**: Atletika -5                   |
+| Těžká krunýřová       | 6       | 3                     | 2500        | **Tělo**: Plížení, Uhýbaní -15<br>**Ruka**: Boj zblízka a z dálky -10<br>**Noha**: Atletika -10                 |
+| Lehká energozbroj     | 8       | 4 (0 když aktivovaná) | 500000      | **Tělo**: Plížení, Uhýbaní -15<br>**Ruka**: Boj zblízka a z dálky -10, Hrubá síla +15<br>**Noha**: Atletika -10 |
+| Lehká aspektová zbroj | 8       | 2                     | ???         | -                                                                                                               |
+| Těžká energozbroj     | 10      | 5 (0 když aktivovaná) | 1000000     | **Tělo**: Plížení, Uhýbaní -20<br>**Ruka**: Boj zblízka a z dálky -15, Hrubá síla +20<br>**Noha**: Atletika -15 |
+| Těžká aspektová zbroj | 10      | 3                     | ???         | **Tělo**: Plížení, Uhýbaní -15<br>**Ruka**: Boj zblízka a z dálky -10<br>**Noha**: Atletika -10                 |
+| Lehká přilba          | 2       | 1                     |             | -                                                                                                               |
+| Střední přilba        | 4       | 2                     |             | Postřeh -10                                                                                                     |
+| Těžká přilba          | 6       | 3                     |             | Postřeh -20, Boj z dálky -10<br>                                                                                |
+### Vlastnosti zbraní
+#### Brutální X
+Pokud tato zbraň způsobí Zranění, způsobí další X Zranění
 #### Dávka X
 Touto zbraní lze vystřelit dávku, která spotřebuje X výstřelů ze zásobníku. Útok pak má -20 Modifikátor, a pokud je úspěšný, X/2 projektilů zasáhne cíl.
 Hod na Útok a Obranu se tedy hází jako normálně, a pokud je útok úspěšný, X/2 projektilů udělí Poškození.
-#### Plnoautomatická X
-Touto zbraní lze vystřelit v plnoautomatickém režimu, která spotřebuje X výstřelů ze zásobníku. Útok pak má -30 Modifikátor, a pokud je úspěšný, X/4 projektilů zasáhne cíl. Zbraň navíc získá Rozptyl.
-Hod na Útok a Obranu se tedy hází jako normálně, a pokud je útok úspěšný, X/4 projektilů udělí Poškození.
+#### Omračující
+S touto zbraní lze provést Bojový manévr Rozhození navíc k dalšímu Bojovému manévru (v případě Kritického zásahu pak lze použít Rozhození a až dva další Bojové Manévry)
+#### Hlasitá
+Výstřel z této zbraně je slyšet široko daleko. Pokud je vystřelena v uzavřeném prostoru, všichni v Zóně kde byla použita si musí hodit na Výdrž, anebo utrpět -20 Modifikátor k Postřehu (sluch) do konce svého příštího tahu
+#### Masivní
+Bojový manévr Zahnání je s touto zbraní o -1 SL levnější
+#### Nesmrtící
+Nemůže způsobit smrt
+#### Ničící zbroj
+Pokud tato zbraň způsobí Zranění, trvale sníží Ochranu Zbroje cíle o Způsobené zranění
+#### Obouruční
+Pro použití jsou potřeba obě ruce
+#### Spolehlivá
+Jednou za scénu, pokud při útoku s touto zbraní hodíš Kritický neúspěch, počítá se pouze jako neúspěch.
+#### Penetrace X
+Ignoruje X Ochrany Zbroje
+#### Plamenomet
+Ignoruje postih k zásahu z Krytu. Pokud způsobí Zranění, způsobí stav Zapálený X, kde X je počet způsobeného zranění.
+#### Automat X
+Touto zbraní lze vystřelit v plnoautomatickém režimu, která spotřebuje X výstřelů ze zásobníku. Útok pak má -30 Modifikátor, a pokud je úspěšný, X/5 projektilů zasáhne cíl. Zbraň navíc zasáhne i všechny cíle na Dotek za stejný počet výstřelů.
+Hod na Útok a Obranu se tedy hází jako normálně, a pokud je útok úspěšný, X/5 projektilů udělí Poškození.
 #### Plošný
 Všechny postavy na Dotek od cíle jsou zasaženy plnou silou. Všechny postavy ve stejné Zóně jako cíl jsou zasaženy za polovinu poškození.
+#### Proti jezdecká
++10 Modifikátor proti nepřátelům o dva řády větší jak ty (např. jezdci v sedle)
+#### Přebíjení
+Počet Akcí po které je nutno zbraň přebíjet
+#### Přetížení X
+Pokud Silové pole zastaví X Poškození, přetíží se a přestane fungovat. Oprava pole zabere 15 minut a hod na Řemeslo
+#### Psychoaktivní
+
+#### Rozptyl
+Všechny postavy Na Dotek od cíle jsou zasaženy za polovinu Poškození
 #### Zásobník X
-Touto zbraní lze vystřelit X-krát, a potom je nutno použít Akci pro nabití (viz Nabíjení)
-## Nové zbroje
-| Typ                   | Ochrana | Váha za díl | Cena za díl | Postihy k Dovednostem                                                                           |
-| --------------------- | ------- | ----------- | ----------- | ----------------------------------------------------------------------------------------------- |
-| Kožešiny/Honosné šaty | 1       | 1           | -           | -                                                                                               |
-| Syntetická pokožka    | 2       | 1           | -           | -                                                                                               |
-| Lehká textilní zbroj  | 4       | 2           | -           | **Tělo**: Plížení, Uhýbaní -10<br>**Ruka**: Boj zblízka a z dálky -5<br>**Noha**: Atletika -5   |
-| Těžká Textilní zbroj  | 6       | 3           | -           | **Tělo**: Plížení, Uhýbaní -15<br>**Ruka**: Boj zblízka a z dálky -10<br>**Noha**: Atletika -10 |
-| Lehká krunýřová zbroj | 8       | 4           | -           | **Tělo**: Plížení, Uhýbaní -20<br>**Ruka**: Boj zblízka a z dálky -15<br>**Noha**: Atletika -15 |
-| Těžká krunýřová zbroj | 10      | 5           | -           | **Tělo**: Plížení, Uhýbaní -25<br>**Ruka**: Boj zblízka a z dálky -20<br>**Noha**: Atletika -20 |
-| Lehká přilba          | 4       | 1           | -           | -                                                                                               |
-| Střední přilba        | 6       | 2           | -           | Postřeh -10                                                                                     |
-| Těžká přilba          | 8       | 3           | -           | Postřeh -20, Boj z dálky -10<br>                                                                |
-### Varianty zbrojí
-#### Mřížková- zbroj
-**Požadavek**: Lehká textilní, těžká textilní
-**Efekt**: Postihy k Dovednostem ze Zbroje jsou o 5 nižší, na minimum 0, a její váha za díl je o 1 nižší.
-**Příklad**: Eldarská mřížková zbroj
-#### Psychoplastická- zbroj
-**Požadavek**: Lehká krunýřová, těžká krunýřová
-**Efekt**: Postihy k Dovednostem ze Zbroje jsou o 10 nižší, na minimum 0, a její váha za díl je o 1 nižší. Navíc tato zbroj ignoruje Penetraci zbraní které ji zasáhnou
-**Příklad**: Zbroj Aspektových válečníků
-#### Stínová- zbroj
-**Požadavek**: Lehká krunýřová, těžká krunýřová
-**Efekt**: Postihy k Dovednostem ze Zbroje jsou o 10 nižší, na minimum 0, a její váha za díl je o 2 nižší. 
-**Příklad**: Zbroj Inkubů
-#### Energo- zbroj
-**Požadavek**: Lehká krunýřová, těžká krunýřová
-**Efekt**:  Postihy k Dovednostem ze Zbroje jsou o 10 nižší, na minimum 0. Navíc získá nositel následující bonusy:
-- Lehká energozbroj: +4 Maximální Nosnost, +10 Modifikátor pro Hrubou sílu, +1 Poškození při Útoku zblízka.
-- Těžká energozbroj: +5 Maximální Nosnost, +20 Modifikátor pro Hrubou sílu, +2 Poškození při Útoku zblízka.
-**Příklad**: AdMechenergozbroj, Sororitas energozbroj
-#### Dýchací přístroj
-**Požadavek**: Přilba
-**Efekt**: Imunní vůči Udušení
-#### Auspex
-**Požadavek**: Přilba
-**Efekt**: Snižuje negativní Modifikátor k Postřehu a Boji z dálky o 15, na minimum 0
-#### Voxová linka
-**Požadavek**: Přilba
-**Efekt**: Umožňuje komunikaci s ostatními na stejné frekvenci do 1 km. Tento dosah je ovlivněn okolním prostředím a komunikace může být rušena či odposlouchávána.
+Touto zbraní lze vystřelit X-krát. Zbraně s vlastností Dávka mají zároveň vlastnost Nabíjení 1, není-li řečeno jinak
+
