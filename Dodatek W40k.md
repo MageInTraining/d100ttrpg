@@ -32,18 +32,18 @@ Viz 3.1.2
 - 50 bodů do libovolných Dovedností
 - 3 libovolné Talenty
 # Talenty
-## Síla z bolesti
+### Síla z bolesti
 **Požadavek**: Zázemí Drukhari
 **Efekt**: Jednou za sezení, pokaždé když nastane jedna z níže uvedených situací, si můžeš obnovit 2 Odhodlání nebo odstranit 1 Únavu:
 - Libovolná postava (včetně tebe) ve Středním Dosahu utrpí Zranění
 - Libovolná postava (včetně tebe) ve Středním Dosahu selže na hod proti Strachu
 - Libovolná postava (včetně tebe) ve Středním Dosahu upadne do Šoku nebo zemře
 Celkem lze tedy pomocí tohoto talentu obnovit až 6 Odhodlání, nebo 3 Únavy, v libovolné kombinaci.
-## Duše na dluh
+### Duše na dluh
 **Požadavek**: Zázemí Drukhari
 **Efekt**: Tato postava si nemůže obnovit více jak polovinu Únavy ze svého Maximálního Odhodlání jinak než prostřednictvím talentu Síla z Bolesti.
 *Např.: Morgana má 13 Maximálního odhodlání. Běžnými způsoby  (jídlo, pití, spánek) si může ze svého ukazatele Odhodlání odstranit maximálně 6 Únavy, a bude tedy vždy mít minimálně 7 Únavy. Jediný způsob jak může odstranit více Únavy je pomocí talentu Síla z bolesti* 
-## Cesta Asuryani I-V
+### Cesta Asuryani I-V
 **Požadavek**: Zázemí Asuryani
 **Efekt**: Jednou za sezení, pokud tvá postava uspěje v Hodu na Dovednost spojenou s danou Cestou, může si obnovit 1 Odhodlání. Tento talent lze koupit až pětkrát, a pokaždé vybrat jinou Cestu kterou tvá postava už kráčela.
 - Cesta Umělce - Performance nebo Řemeslo
@@ -57,13 +57,13 @@ Celkem lze tedy pomocí tohoto talentu obnovit až 6 Odhodlání, nebo 3 Únavy,
 - Cesta Námořníka - Jízda nebo Hrubá síla
 - Cesta Truchlícího - Vůle
 - Cesta Služebníka - Výdrž
-## Veden proroctvím
+### Veden proroctvím
 **Požadavek**: Zázemí Asuryani
 **Efekt**: Jednou za sezení, pokud jsi úspěšně postoupil v naplňování jednoho ze svých Cílů, můžeš si obnovit 3 Odhodlání
-## Duše místa I, II, III
+### Duše místa I, II, III
 **Požadavek**: Zázemí Exodité
 **Efekt**: Jednou za sezení můžeš provést Přípravu Bojiště jako Volnou Akci, i během boje či jiné stresové situace. Použitá Dovednost je Postřeh, Přežití nebo Vhled. Tento talent lze koupit až třikrát, pro tři použití během sezení.
-## Divoký Hon
+### Divoký Hon
 **Požadavek**: Zázemí Exodité
 **Efekt**: Třikrát za sezení, pokud tvoje postava uspěje v hodu proti oponentovi proti kterému házela jiná spřátelená postava, ať už úspěšně nebo neúspěšně, získá tvoje postava zpět 1 Odhodlání.
 Tento talent lze použít v Boji, v sociální konfliktu, nebo kdekoli jinde kde by jeho spuštění reprezentovalo použití skupinové taktiky a smečkové mentality.
@@ -71,6 +71,9 @@ Tento talent lze použít v Boji, v sociální konfliktu, nebo kdekoli jinde kde
 **Požadavek**: Boj zblízka 50
 **Efekt:** Proti Útoku z dálky se lze krýt s použitím Energo- nebo Silo- zbraně. Pokud je takový hod Kritický úspěch, střela je odražena zpět na útočníka, s DoS rovnému tvému hodu na Kryt.
 Nelze použít proti granátům.
+### Zvýšený Warpový Náboj I-V
+**Požadavek**: Psykerství 20, 40, 60, 80, 100
+**Efekt:** Zvýší tvůj Maximální Warpový Náboj o 2. Tento talent lze koupit až pětkrát, pro celkové zvýšení o 10.
 # Výbava
 ## Zbraně pro boj zblízka
 | Jméno             | Poškození | Vyber lokaci | Povalení | Délka |         Váha | Cena | Vlastnosti                                                        |
@@ -163,7 +166,7 @@ Nelze použít proti granátům.
 | --------------------- | ------- | --------------------- | ----------- | --------------------------------------------------------------------------------------------------------------- |
 | Lehká kožená          | 1       | 1                     | 2           | -                                                                                                               |
 | Těžká kožená          | 2       | 1                     | 12          | -                                                                                                               |
-| Bojový overal         | 2       | 0                     | 250         |                                                                                                                 |
+| Bojový overal         | 2       | 0                     | 250         | -                                                                                                               |
 | Lehká protistřepinová | 3       | 1                     | 150         | -                                                                                                               |
 | Těžká protistřepinová | 4       | 2                     | 250         | **Tělo**: Plížení, Uhýbaní -10<br>**Ruka**: Boj zblízka a z dálky -5<br>**Noha**: Atletika -5                   |
 | Lehká mřížková        | 4       | 2                     | 600         | -                                                                                                               |
@@ -213,9 +216,21 @@ Počet Akcí po které je nutno zbraň přebíjet
 #### Přetížení X
 Pokud Silové pole zastaví X Poškození, přetíží se a přestane fungovat. Oprava pole zabere 15 minut a hod na Řemeslo
 #### Psychoaktivní
-
+Zvýší Poškození zbraně o aktuální Warpový Náboj uživatele
 #### Rozptyl
 Všechny postavy Na Dotek od cíle jsou zasaženy za polovinu Poškození
 #### Zásobník X
 Touto zbraní lze vystřelit X-krát. Zbraně s vlastností Dávka mají zároveň vlastnost Nabíjení 1, není-li řečeno jinak
-
+# Psykerství
+- Používá pravidla pro Psykery ze hry Imperium Maledictum, s následujícími úpravami
+- Nová Odborná dovednost Psykerství
+- Warpový náboj
+	- Nový atribut: Okamžitý Warpový náboj
+	- Nový atribut: Maximální Warpový náboj, v základu 10
+- Purging probíhá jako hod na Vůli
+- Deny the Witch funguje jako hod na Vůli
+- Namísto Výhody a Nevýhody použij +/- 15 Modifikátor k hodu
+- Jednotlivé Psykerské síly fungují jako Talenty, a stojí 5 XP/talent
+- Jednotlivé Disciplíny jsou Talenty, a jejich zakoupením zároveň postava získá zdarma jednu související Psykerskou sílu dle svého výběru
+- Psychické fenomény, Perils of the Warp a Malignance fungují jako v Imperium Maledictum
+	- Eldaři si nehází na Mutace
